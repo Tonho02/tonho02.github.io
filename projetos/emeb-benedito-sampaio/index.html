@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f2a36">
+<title>EMEB Benedito Sampaio – 3D</title>
+<link rel="stylesheet" href="../visualizador-3d/visualizador.css">
+<script>
+  window.PROJETO = {
+    nome: 'EMEB Benedito Sampaio',
+    pasta: 'projetos/emeb-benedito-sampaio/modelo'
+  };
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "../visualizador-3d/libs/three/build/three.module.min.js",
+  "three/addons/": "../visualizador-3d/libs/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="cena"></div>
+<header>
+  <div><strong id="titulo"></strong><small id="versao"></small></div>
+  <button id="recarregar" title="Buscar versão nova">⟳</button>
+</header>
+<p id="status"></p>
+<footer>
+  <button id="reset" title="Enquadrar">⌂</button>
+  <label>Corte <input id="corte" type="range" min="0" max="100" value="100"></label>
+  <button id="tela" title="Tela cheia">⛶</button>
+</footer>
+<script type="module" src="../visualizador-3d/visualizador.js"></script>
+</body>
+</html>
